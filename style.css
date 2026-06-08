@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: gray;
+    background-color: lightgray;
+}
+
+h1 {
+    color: darkblue;
+    background-color: cyan;
+    font-size: 32px;
+    text-align: center;
+    letter-spacing: 2px;
+    font-family: anurati;
+}
+
+#main-title {
+    color: darkred;
+    background-color: mistyrose;
+}
+
+.intro-para p {
+    font-size: 22px;
+    background-color: rgb(183, 238, 238);
+    color: teal;
+}
+
+
+.nav-link {
+    color: forestgreen;
+    background-color: lightyellow;
+    text-decoration: none;
+    font-size: 22px;
+
+}
+
+.content-para {
+    color: teal;
+    background-color: rgb(29, 246, 246);
+    font-size: 22px;
+}
+
+.color-box p {
+    color: saddlebrown;
+    background-color: lemonchiffon;
+    font-size: 22px;
+
+}
+
+.color-box>p {
+    color: goldenrod;
+    background-color: ivory;
+}
+
+.color-box+p {
+    color: teal;
+    background-color: rgb(29, 246, 246);
+}
+
+footer {
+    font-size: 22px;
+}
